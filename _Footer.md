@@ -12,9 +12,6 @@
 * https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md#how-to-add-new-implementations-models-frameworks-hardware?
 * https://www.youtube.com/watch?v=eI1Hoecc3ho
 * https://www.youtube.com/watch?v=hKeXg2Cg4ng
-
-
-
 * https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md#how-to-add-new-implementations-models-frameworks-hardware?
 
 
@@ -25,6 +22,3 @@
 * https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/get-preprocessed-dataset-openorca/
 * https://github.com/mlcommons/cm4mlops
 * https://github.com/mlcommons/cm4mlops/tree/main/script
-
-
-
