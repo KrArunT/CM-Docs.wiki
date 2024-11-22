@@ -1,4 +1,3 @@
-## Important Links
 ---
 * https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
 * https://access.cknowledge.org/playground/
