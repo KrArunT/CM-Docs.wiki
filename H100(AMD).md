@@ -20,7 +20,7 @@ cm run script --tags=run-mlperf,inference,_r4.1-dev,_all-scenarios \
    --implementation=reference \
    --framework=pytorch \
    --category=datacenter \
-   --server_target_qps=50 \
+   --server_target_qps=1 \
    --execution_mode=valid \
    --device=cuda \
    --quiet
