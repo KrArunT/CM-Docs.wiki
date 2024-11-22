@@ -1,5 +1,5 @@
 ---
-* https://github.com/KrArunT/MLPerf-LLM-Benchmarks/tree/main (**LLamma2-7b-chat-hf Custom**)
+* [**LLamma2-7b-chat-hf Custom**](https://github.com/KrArunT/MLPerf-LLM-Benchmarks/tree/main) 
 * https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
 * https://access.cknowledge.org/playground/
 * https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
