@@ -1,8 +1,5 @@
 # MLPerf Benchmark commands on NVIDIA GPU
 
-## Concepts:
-https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
-
 ## Steps: 
 
 ``` sh
