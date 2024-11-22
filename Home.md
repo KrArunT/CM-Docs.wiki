@@ -4,5 +4,5 @@ Welcome to the CM-Docs wiki!
 2. **[Environment Setup Guide](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#environment-setup)**   
 3. **[Run Benchmark](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#run-benchmark)** \
 3.1. [Huggingface Login](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#hugging-face-login)
-4. **[Screen Command Management](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#screen-management)**   
-5. **[Important Links](https://github.com/KrArunT/CM-Docs/wiki/Important-Links)**
+3.2. [Screen Command Management](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#screen-management)  
+4. **[Important Links](https://github.com/KrArunT/CM-Docs/wiki/Important-Links)**
