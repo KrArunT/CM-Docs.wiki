@@ -42,5 +42,7 @@
 2. [Video 2](https://www.youtube.com/watch?v=hKeXg2Cg4ng)
 
 ---
+https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
+
 
 Let me know if you need further grouping or annotations!
