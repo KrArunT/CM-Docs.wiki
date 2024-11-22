@@ -43,6 +43,3 @@
 
 ---
 https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
-
-
-Let me know if you need further grouping or annotations!
