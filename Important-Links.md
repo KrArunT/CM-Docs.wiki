@@ -48,3 +48,6 @@
 
 ---
 https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/
+
+### Paper
+https://arxiv.org/pdf/1911.02549
