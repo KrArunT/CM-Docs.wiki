@@ -2,7 +2,7 @@
 ---
 
 ### **MLCommons Documentation and Benchmarks**
-1. [[LLaMA 2 - 70B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)  
+1. [LLaMA 2 - 70B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)  
 2. [[Mixtral-8x7B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/mixtral-8x7b/)](https://docs.mlcommons.org/inference/benchmarks/language/mixtral-8x7b/)  
 3. [[MLCommons CM4MLOps](https://docs.mlcommons.org/cm4mlops/)](https://docs.mlcommons.org/cm4mlops/)  
 4. [[Run MLPerf Inference App](https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/run-mlperf-inference-app/)](https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/run-mlperf-inference-app/)  
