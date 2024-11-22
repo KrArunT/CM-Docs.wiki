@@ -1,3 +1,1 @@
-Sidebar
-1
-3
+sidebar
