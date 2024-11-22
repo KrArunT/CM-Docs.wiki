@@ -1,5 +1,3 @@
-# MLPerf Collective Mind: LLM Benchmarking Automation Documentation
-
 Welcome to the **MLPerf Collective Mind** benchmarking automation documentation! This guide will walk you through the steps needed to benchmark large language models (LLMs) using the MLPerf framework.
 
 ## Table of Contents
