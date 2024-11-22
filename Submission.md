@@ -1,0 +1,1 @@
+* https://docs.mlcommons.org/inference/submission/
