@@ -17,3 +17,14 @@ https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/get-preprocessed-data
 https://github.com/mlcommons/cm4mlops
 https://github.com/mlcommons/cm4mlops/tree/main/script
 
+Import environment variables:
+
+--env.CM_MLPERF_CUSTOM_MODEL_PATH=models/Llama2-70b-chat-hf \
+--env.CM_ML_MODEL_FULL_NAME=llama2-70b-99 \
+--env.LLAMA2_CHECKPOINT_PATH=/mnt/Scratch_space/Llama-2-7b-chat-hf
+--uid
+--checkpoint
+
+Cache Path:
+CM/repos/local/cache
+
