@@ -19,27 +19,27 @@
 
 ### **MLCommons GitHub Resources**
 1. [Inference Policies](https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc) 
-2. [[SC22 MLPerf Tutorial](https://github.com/mlcommons/ck/blob/master/docs/tutorials/sc22-scc-mlperf.md)](https://github.com/mlcommons/ck/blob/master/docs/tutorials/sc22-scc-mlperf.md)  
-3. [[Concept Tutorials](https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md)](https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md)  
-4. [[Inference README](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md)](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md)  
-5. [[Add New Implementations](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md#how-to-add-new-implementations-models-frameworks-hardware)](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md#how-to-add-new-implementations-models-frameworks-hardware)  
+2. [SC22 MLPerf Tutorial](https://github.com/mlcommons/ck/blob/master/docs/tutorials/sc22-scc-mlperf.md) 
+3. [Concept Tutorials](https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md)
+4. [Inference README](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md)
+5. [Add New Implementations](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md#how-to-add-new-implementations-models-frameworks-hardware)  
 
 ---
 
 ### **CK CM4MLOps GitHub**
-1. [[CM4MLOps Main Page](https://github.com/mlcommons/cm4mlops)](https://github.com/mlcommons/cm4mlops)  
-2. [[Script Repository](https://github.com/mlcommons/cm4mlops/tree/main/script)](https://github.com/mlcommons/cm4mlops/tree/main/script)  
+1. [CM4MLOps Main Page](https://github.com/mlcommons/cm4mlops) 
+2. [Script Repository](https://github.com/mlcommons/cm4mlops/tree/main/script) 
 
 ---
 
 ### **Playground**
-1. [[CKnowledge Playground](https://access.cknowledge.org/playground/)](https://access.cknowledge.org/playground/)  
+1. [CKnowledge Playground](https://access.cknowledge.org/playground/)  
 
 ---
 
 ### **YouTube References**
-1. [[Video 1](https://www.youtube.com/watch?v=eI1Hoecc3ho)](https://www.youtube.com/watch?v=eI1Hoecc3ho)  
-2. [[Video 2](https://www.youtube.com/watch?v=hKeXg2Cg4ng)](https://www.youtube.com/watch?v=hKeXg2Cg4ng)  
+1. [Video 1](https://www.youtube.com/watch?v=eI1Hoecc3ho)
+2. [Video 2](https://www.youtube.com/watch?v=hKeXg2Cg4ng)
 
 ---
 
