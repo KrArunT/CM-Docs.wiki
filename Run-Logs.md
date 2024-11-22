@@ -56,8 +56,8 @@ cm run script --tags=run-mlperf,inference,_r4.1-dev,_performance-only,_short  \
    --rerun
 
 ```
-<summary>
-<Click here to see Output Log><b>
+<details>
+<summary><b>Click here to see Output Log</b></summary>
 
 ```
 INFO:root:* cm run script "run-mlperf inference _r4.1-dev _performance-only _short"
@@ -300,5 +300,4 @@ Samples run: 1
 
 
 ```
-</b></Click here to see Output Log>
-</summary>
+</details>
