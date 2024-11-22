@@ -1,1 +1,29 @@
-MLPerf Collective Mind: LLM Benchmarking Automation Documentation
+```
+--clean=value → CM_MLPERF_CLEAN_SUBMISSION_DIR=value
+--count=value → CM_MLPERF_LOADGEN_QUERY_COUNT=value
+--debug=value → CM_DEBUG_SCRIPT_BENCHMARK_PROGRAM=value
+--docker=value → CM_RUN_DOCKER_CONTAINER=value
+--gpu_name=value → CM_NVIDIA_GPU_NAME=value
+--hw_name=value → CM_HW_NAME=value
+--imagenet_path=value → IMAGENET_PATH=value
+--max_amps=value → CM_MLPERF_POWER_MAX_AMPS=value
+--max_batchsize=value → CM_MLPERF_LOADGEN_MAX_BATCHSIZE=value
+--max_volts=value → CM_MLPERF_POWER_MAX_VOLTS=value
+--mode=value → CM_MLPERF_LOADGEN_MODE=value
+--multistream_target_latency=value → CM_MLPERF_LOADGEN_MULTISTREAM_TARGET_LATENCY=value
+--ntp_server=value → CM_MLPERF_POWER_NTP_SERVER=value
+--num_threads=value → CM_NUM_THREADS=value
+--offline_target_qps=value → CM_MLPERF_LOADGEN_OFFLINE_TARGET_QPS=value
+--output_dir=value → OUTPUT_BASE_DIR=value
+--power=value → CM_MLPERF_POWER=value
+--power_server=value → CM_MLPERF_POWER_SERVER_ADDRESS=value
+--readme=value → CM_MLPERF_README=value
+--regenerate_files=value → CM_REGENERATE_MEASURE_FILES=value
+--rerun=value → CM_RERUN=value
+--scenario=value → CM_MLPERF_LOADGEN_SCENARIO=value
+--server_target_qps=value → CM_MLPERF_LOADGEN_SERVER_TARGET_QPS=value
+--singlestream_target_latency=value → CM_MLPERF_LOADGEN_SINGLESTREAM_TARGET_LATENCY=value
+--target_latency=value → CM_MLPERF_LOADGEN_TARGET_LATENCY=value
+--target_qps=value → CM_MLPERF_LOADGEN_TARGET_QPS=value
+--test_query_count=value → CM_TEST_QUERY_COUNT=value
+```
