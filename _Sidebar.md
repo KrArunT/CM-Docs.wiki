@@ -1,1 +1,1 @@
-sidebar
+MLPerf Collective Mind: LLM Benchmarking Automation Documentation
