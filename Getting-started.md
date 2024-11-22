@@ -43,15 +43,14 @@ cm run experiment --tags=repro,run-mlperf,inference -- \
 
 ```
 ## HF Login
-
-![alt text](![](https://github.com/KrArunT/CM-Docs/blob/main/image.png)
+(![](https://github.com/KrArunT/CM-Docs/blob/main/image.png)
 
 Provide your HF Username and password twice. 
 
 #### Note: 
 Inplace of Password use **HF_Access_Token** to login not your **HF password**.
 
-![alt text](image-1.png)
+!(https://github.com/KrArunT/CM-Docs/blob/main/image2.png)
 
 * [detached from 1822397.pts-19.smc3598gpu-os]
 
