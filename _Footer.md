@@ -1,6 +1,8 @@
 ## Important Links
 ---
 * https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
+* https://access.cknowledge.org/playground/
+* https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
 
 ### **MLCommons Documentation and Benchmarks**
 1. [LLaMA 2 - 70B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)  
@@ -43,5 +45,4 @@
 2. [Video 2](https://www.youtube.com/watch?v=hKeXg2Cg4ng)
 
 ---
-https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
 https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/
