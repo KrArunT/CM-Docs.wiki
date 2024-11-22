@@ -3,11 +3,11 @@
 
 ### **MLCommons Documentation and Benchmarks**
 1. [LLaMA 2 - 70B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)  
-2. [[Mixtral-8x7B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/mixtral-8x7b/)](https://docs.mlcommons.org/inference/benchmarks/language/mixtral-8x7b/)  
-3. [[MLCommons CM4MLOps](https://docs.mlcommons.org/cm4mlops/)](https://docs.mlcommons.org/cm4mlops/)  
-4. [[Run MLPerf Inference App](https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/run-mlperf-inference-app/)](https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/run-mlperf-inference-app/)  
-5. [[AI-ML Datasets Overview](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/)](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/)  
-6. [[OpenOrca Preprocessed Dataset](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/get-preprocessed-dataset-openorca/)](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/get-preprocessed-dataset-openorca/)  
+2. [Mixtral-8x7B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/mixtral-8x7b/)  
+3. [MLCommons CM4MLOps](https://docs.mlcommons.org/cm4mlops/)  
+4. [Run MLPerf Inference App](https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/run-mlperf-inference-app/)  
+5. [AI-ML Datasets Overview](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/)  
+6. [OpenOrca Preprocessed Dataset](https://docs.mlcommons.org/cm4mlops/scripts/AI-ML-datasets/get-preprocessed-dataset-openorca/)
 
 ---
 
