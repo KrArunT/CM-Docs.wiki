@@ -44,7 +44,7 @@ cm run experiment --tags=repro,run-mlperf,inference -- \
 ```
 ## HF Login
 
-![alt text](![](/home/arun/MLPerf_docs/image.png)
+![alt text](![](https://github.com/KrArunT/CM-Docs/blob/main/image.png)
 
 Provide your HF Username and password twice. 
 
