@@ -12,13 +12,13 @@
 ---
 
 ### **Hugging Face and Tools**
-1. [[Hugging Face LLaMA 2 - 7B Chat Model](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)  
-2. [[Hugging Face API Tokens](https://huggingface.co/settings/tokens)](https://huggingface.co/settings/tokens)  
+1. [Hugging Face LLaMA 2 - 7B Chat Model](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf)
+2. [Hugging Face API Tokens](https://huggingface.co/settings/tokens) 
 
 ---
 
 ### **MLCommons GitHub Resources**
-1. [[Inference Policies](https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc)](https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc)  
+1. [Inference Policies](https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc) 
 2. [[SC22 MLPerf Tutorial](https://github.com/mlcommons/ck/blob/master/docs/tutorials/sc22-scc-mlperf.md)](https://github.com/mlcommons/ck/blob/master/docs/tutorials/sc22-scc-mlperf.md)  
 3. [[Concept Tutorials](https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md)](https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md)  
 4. [[Inference README](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md)](https://github.com/mlcommons/ck/blob/master/docs/mlperf/inference/README.md)  
