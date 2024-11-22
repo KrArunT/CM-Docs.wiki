@@ -1,5 +1,6 @@
 ## Important Links
 ---
+* https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
 
 ### **MLCommons Documentation and Benchmarks**
 1. [LLaMA 2 - 70B Benchmark](https://docs.mlcommons.org/inference/benchmarks/language/llama2-70b/)  
@@ -43,5 +44,4 @@
 
 ---
 https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
-https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
 https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/
