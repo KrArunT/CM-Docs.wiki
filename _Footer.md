@@ -43,3 +43,5 @@
 
 ---
 https://github.com/mlcommons/ck/blob/master/docs/tutorials/concept.md
+https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/app-mlperf-inference/
+https://docs.mlcommons.org/cm4mlops/scripts/Modular-MLPerf-inference-benchmark-pipeline/
