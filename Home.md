@@ -5,4 +5,5 @@ Welcome to the CM-Docs wiki!
 3. **[Run Benchmark](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#run-benchmark)** \
 3.1. [Huggingface Login](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#hugging-face-login) \
 3.2. [Screen Command Management](https://github.com/KrArunT/CM-Docs/wiki/Getting-started#screen-management)  
+4. **[Benchmarking steps for Llama2-70b on H100(AMD) GPU](https://github.com/KrArunT/CM-Docs/wiki/H100(AMD))**
 4. **[Important Links](https://github.com/KrArunT/CM-Docs/wiki/Important-Links)**
